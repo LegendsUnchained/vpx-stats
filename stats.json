@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-01T18:07:06.370Z",
+  "generatedAt": "2027-01-01T20:07:06.977Z",
   "modelDefinitions": [
     {
       "key": "HA9919",
@@ -20,101 +20,101 @@
   "periods": {
     "day": {
       "label": "Last 24 hours",
-      "start": "2026-12-31T18:00:00.000Z",
-      "end": "2027-01-01T18:00:00.000Z",
-      "totalPlays": 1442,
-      "activeTables": 278,
-      "unmatchedPlays": 387,
+      "start": "2026-12-31T20:00:00.000Z",
+      "end": "2027-01-01T20:00:00.000Z",
+      "totalPlays": 1444,
+      "activeTables": 275,
+      "unmatchedPlays": 401,
       "models": {
         "HA9919": {
-          "totalPlays": 157,
-          "activeTables": 61,
-          "unmatchedPlays": 43
+          "totalPlays": 156,
+          "activeTables": 65,
+          "unmatchedPlays": 41
         },
         "HA9920": {
-          "totalPlays": 1285,
-          "activeTables": 269,
-          "unmatchedPlays": 344
+          "totalPlays": 1288,
+          "activeTables": 265,
+          "unmatchedPlays": 360
         }
       }
     },
     "week": {
       "label": "Last 7 days",
-      "start": "2026-12-25T18:00:00.000Z",
-      "end": "2027-01-01T18:00:00.000Z",
-      "totalPlays": 8539,
+      "start": "2026-12-25T20:00:00.000Z",
+      "end": "2027-01-01T20:00:00.000Z",
+      "totalPlays": 8509,
       "activeTables": 427,
-      "unmatchedPlays": 2876,
+      "unmatchedPlays": 2879,
       "models": {
         "HA9919": {
-          "totalPlays": 733,
-          "activeTables": 212,
-          "unmatchedPlays": 316
+          "totalPlays": 731,
+          "activeTables": 211,
+          "unmatchedPlays": 314
         },
         "HA9920": {
-          "totalPlays": 7806,
-          "activeTables": 423,
-          "unmatchedPlays": 2560
+          "totalPlays": 7778,
+          "activeTables": 425,
+          "unmatchedPlays": 2565
         }
       }
     },
     "month": {
       "label": "Last 30 days",
-      "start": "2026-12-02T18:00:00.000Z",
-      "end": "2027-01-01T18:00:00.000Z",
-      "totalPlays": 38656,
+      "start": "2026-12-02T20:00:00.000Z",
+      "end": "2027-01-01T20:00:00.000Z",
+      "totalPlays": 38666,
       "activeTables": 436,
-      "unmatchedPlays": 8349,
+      "unmatchedPlays": 8368,
       "models": {
         "HA9919": {
-          "totalPlays": 2947,
-          "activeTables": 355,
-          "unmatchedPlays": 900
+          "totalPlays": 2936,
+          "activeTables": 354,
+          "unmatchedPlays": 893
         },
         "HA9920": {
-          "totalPlays": 35709,
+          "totalPlays": 35730,
           "activeTables": 436,
-          "unmatchedPlays": 7449
+          "unmatchedPlays": 7475
         }
       }
     },
     "year": {
       "label": "Last 365 days",
       "start": "2026-08-26T00:00:00.000Z",
-      "end": "2027-01-01T18:00:00.000Z",
-      "totalPlays": 195562,
+      "end": "2027-01-01T20:00:00.000Z",
+      "totalPlays": 195700,
       "activeTables": 436,
-      "unmatchedPlays": 31249,
+      "unmatchedPlays": 31283,
       "models": {
         "HA9919": {
-          "totalPlays": 13503,
+          "totalPlays": 13515,
           "activeTables": 435,
           "unmatchedPlays": 1810
         },
         "HA9920": {
-          "totalPlays": 182059,
+          "totalPlays": 182185,
           "activeTables": 436,
-          "unmatchedPlays": 29439
+          "unmatchedPlays": 29473
         }
       }
     },
     "all": {
       "label": "All time",
       "start": "2026-08-26T00:00:00.000Z",
-      "end": "2027-01-01T18:00:00.000Z",
-      "totalPlays": 195562,
+      "end": "2027-01-01T20:00:00.000Z",
+      "totalPlays": 195700,
       "activeTables": 436,
-      "unmatchedPlays": 31249,
+      "unmatchedPlays": 31283,
       "models": {
         "HA9919": {
-          "totalPlays": 13503,
+          "totalPlays": 13515,
           "activeTables": 435,
           "unmatchedPlays": 1810
         },
         "HA9920": {
-          "totalPlays": 182059,
+          "totalPlays": 182185,
           "activeTables": 436,
-          "unmatchedPlays": 29439
+          "unmatchedPlays": 29473
         }
       }
     }
@@ -219,7 +219,7 @@
       "counts": {
         "day": 4,
         "week": 30,
-        "month": 78,
+        "month": 77,
         "year": 503,
         "all": 503
       },
@@ -234,7 +234,7 @@
         "HA9920": {
           "day": 4,
           "week": 30,
-          "month": 77,
+          "month": 76,
           "year": 477,
           "all": 477
         }
@@ -249,7 +249,7 @@
       "counts": {
         "day": 0,
         "week": 4,
-        "month": 23,
+        "month": 22,
         "year": 171,
         "all": 171
       },
@@ -264,7 +264,7 @@
         "HA9920": {
           "day": 0,
           "week": 4,
-          "month": 22,
+          "month": 21,
           "year": 149,
           "all": 149
         }
@@ -309,7 +309,7 @@
       "counts": {
         "day": 3,
         "week": 11,
-        "month": 39,
+        "month": 38,
         "year": 180,
         "all": 180
       },
@@ -324,7 +324,7 @@
         "HA9920": {
           "day": 2,
           "week": 10,
-          "month": 38,
+          "month": 37,
           "year": 175,
           "all": 175
         }
@@ -398,10 +398,10 @@
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-acdclucipremium.webp",
       "counts": {
         "day": 10,
-        "week": 89,
-        "month": 423,
-        "year": 3182,
-        "all": 3182
+        "week": 88,
+        "month": 424,
+        "year": 3183,
+        "all": 3183
       },
       "modelCounts": {
         "HA9919": {
@@ -413,10 +413,10 @@
         },
         "HA9920": {
           "day": 10,
-          "week": 89,
-          "month": 404,
-          "year": 3055,
-          "all": 3055
+          "week": 88,
+          "month": 405,
+          "year": 3056,
+          "all": 3056
         }
       }
     },
@@ -427,9 +427,9 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-acdcprovault.webp",
       "counts": {
-        "day": 9,
+        "day": 8,
         "week": 42,
-        "month": 254,
+        "month": 249,
         "year": 1359,
         "all": 1359
       },
@@ -442,9 +442,9 @@
           "all": 40
         },
         "HA9920": {
-          "day": 9,
+          "day": 8,
           "week": 41,
-          "month": 251,
+          "month": 246,
           "year": 1319,
           "all": 1319
         }
@@ -488,7 +488,7 @@
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-aerosmith.webp",
       "counts": {
         "day": 2,
-        "week": 24,
+        "week": 23,
         "month": 78,
         "year": 732,
         "all": 732
@@ -503,7 +503,7 @@
         },
         "HA9920": {
           "day": 2,
-          "week": 23,
+          "week": 22,
           "month": 76,
           "year": 704,
           "all": 704
@@ -697,16 +697,16 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-amazingspidermansse.webp",
       "counts": {
-        "day": 9,
-        "week": 35,
+        "day": 5,
+        "week": 34,
         "month": 83,
         "year": 590,
         "all": 590
       },
       "modelCounts": {
         "HA9919": {
-          "day": 6,
-          "week": 14,
+          "day": 2,
+          "week": 13,
           "month": 18,
           "year": 47,
           "all": 47
@@ -999,7 +999,7 @@
       "counts": {
         "day": 0,
         "week": 8,
-        "month": 33,
+        "month": 32,
         "year": 283,
         "all": 283
       },
@@ -1007,7 +1007,7 @@
         "HA9919": {
           "day": 0,
           "week": 0,
-          "month": 3,
+          "month": 2,
           "year": 14,
           "all": 14
         },
@@ -1029,7 +1029,7 @@
       "counts": {
         "day": 0,
         "week": 40,
-        "month": 206,
+        "month": 205,
         "year": 450,
         "all": 450
       },
@@ -1044,7 +1044,7 @@
         "HA9920": {
           "day": 0,
           "week": 39,
-          "month": 199,
+          "month": 198,
           "year": 425,
           "all": 425
         }
@@ -1057,26 +1057,26 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-austinpowers.webp",
       "counts": {
-        "day": 15,
-        "week": 38,
-        "month": 98,
-        "year": 814,
-        "all": 814
+        "day": 17,
+        "week": 40,
+        "month": 99,
+        "year": 816,
+        "all": 816
       },
       "modelCounts": {
         "HA9919": {
           "day": 1,
           "week": 1,
-          "month": 4,
+          "month": 3,
           "year": 49,
           "all": 49
         },
         "HA9920": {
-          "day": 14,
-          "week": 37,
-          "month": 94,
-          "year": 765,
-          "all": 765
+          "day": 16,
+          "week": 39,
+          "month": 96,
+          "year": 767,
+          "all": 767
         }
       }
     },
@@ -1087,11 +1087,11 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-avatar.webp",
       "counts": {
-        "day": 12,
-        "week": 17,
-        "month": 73,
-        "year": 655,
-        "all": 655
+        "day": 17,
+        "week": 22,
+        "month": 78,
+        "year": 660,
+        "all": 660
       },
       "modelCounts": {
         "HA9919": {
@@ -1102,11 +1102,11 @@
           "all": 37
         },
         "HA9920": {
-          "day": 12,
-          "week": 16,
-          "month": 67,
-          "year": 618,
-          "all": 618
+          "day": 17,
+          "week": 21,
+          "month": 72,
+          "year": 623,
+          "all": 623
         }
       }
     },
@@ -1117,26 +1117,26 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-avengers.webp",
       "counts": {
-        "day": 40,
-        "week": 239,
-        "month": 547,
-        "year": 1510,
-        "all": 1510
+        "day": 30,
+        "week": 244,
+        "month": 551,
+        "year": 1515,
+        "all": 1515
       },
       "modelCounts": {
         "HA9919": {
           "day": 0,
           "week": 0,
-          "month": 2,
+          "month": 1,
           "year": 107,
           "all": 107
         },
         "HA9920": {
-          "day": 40,
-          "week": 239,
-          "month": 545,
-          "year": 1403,
-          "all": 1403
+          "day": 30,
+          "week": 244,
+          "month": 550,
+          "year": 1408,
+          "all": 1408
         }
       }
     },
@@ -1149,7 +1149,7 @@
       "counts": {
         "day": 3,
         "week": 15,
-        "month": 83,
+        "month": 82,
         "year": 445,
         "all": 445
       },
@@ -1164,7 +1164,7 @@
         "HA9920": {
           "day": 2,
           "week": 13,
-          "month": 72,
+          "month": 71,
           "year": 420,
           "all": 420
         }
@@ -1208,7 +1208,7 @@
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-badgirlsfromspace.webp",
       "counts": {
         "day": 1,
-        "week": 24,
+        "week": 23,
         "month": 104,
         "year": 766,
         "all": 766
@@ -1223,7 +1223,7 @@
         },
         "HA9920": {
           "day": 1,
-          "week": 18,
+          "week": 17,
           "month": 97,
           "year": 735,
           "all": 735
@@ -1327,7 +1327,7 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-batman.webp",
       "counts": {
-        "day": 1,
+        "day": 0,
         "week": 16,
         "month": 71,
         "year": 637,
@@ -1342,7 +1342,7 @@
           "all": 27
         },
         "HA9920": {
-          "day": 1,
+          "day": 0,
           "week": 16,
           "month": 70,
           "year": 610,
@@ -1358,7 +1358,7 @@
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-batman66flash.webp",
       "counts": {
         "day": 2,
-        "week": 25,
+        "week": 24,
         "month": 116,
         "year": 657,
         "all": 657
@@ -1373,7 +1373,7 @@
         },
         "HA9920": {
           "day": 2,
-          "week": 19,
+          "week": 18,
           "month": 109,
           "year": 615,
           "all": 615
@@ -1387,26 +1387,26 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-batman66premium.webp",
       "counts": {
-        "day": 18,
-        "week": 154,
-        "month": 608,
-        "year": 2424,
-        "all": 2424
+        "day": 21,
+        "week": 152,
+        "month": 611,
+        "year": 2427,
+        "all": 2427
       },
       "modelCounts": {
         "HA9919": {
           "day": 1,
-          "week": 21,
+          "week": 20,
           "month": 106,
           "year": 224,
           "all": 224
         },
         "HA9920": {
-          "day": 17,
-          "week": 133,
-          "month": 502,
-          "year": 2200,
-          "all": 2200
+          "day": 20,
+          "week": 132,
+          "month": 505,
+          "year": 2203,
+          "all": 2203
         }
       }
     },
@@ -1447,11 +1447,11 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-baywatch.webp",
       "counts": {
-        "day": 6,
-        "week": 37,
-        "month": 202,
-        "year": 1277,
-        "all": 1277
+        "day": 7,
+        "week": 38,
+        "month": 203,
+        "year": 1278,
+        "all": 1278
       },
       "modelCounts": {
         "HA9919": {
@@ -1462,11 +1462,11 @@
           "all": 102
         },
         "HA9920": {
-          "day": 6,
-          "week": 37,
-          "month": 200,
-          "year": 1175,
-          "all": 1175
+          "day": 7,
+          "week": 38,
+          "month": 201,
+          "year": 1176,
+          "all": 1176
         }
       }
     },
@@ -1477,8 +1477,8 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-bbhpinballed.webp",
       "counts": {
-        "day": 6,
-        "week": 26,
+        "day": 5,
+        "week": 25,
         "month": 89,
         "year": 710,
         "all": 710
@@ -1492,8 +1492,8 @@
           "all": 35
         },
         "HA9920": {
-          "day": 4,
-          "week": 23,
+          "day": 3,
+          "week": 22,
           "month": 84,
           "year": 675,
           "all": 675
@@ -1507,7 +1507,7 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-beastieboys.webp",
       "counts": {
-        "day": 11,
+        "day": 7,
         "week": 79,
         "month": 238,
         "year": 1038,
@@ -1522,7 +1522,7 @@
           "all": 28
         },
         "HA9920": {
-          "day": 11,
+          "day": 7,
           "week": 77,
           "month": 235,
           "year": 1010,
@@ -1537,11 +1537,11 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-beatles.webp",
       "counts": {
-        "day": 5,
-        "week": 43,
-        "month": 136,
-        "year": 1196,
-        "all": 1196
+        "day": 8,
+        "week": 45,
+        "month": 139,
+        "year": 1199,
+        "all": 1199
       },
       "modelCounts": {
         "HA9919": {
@@ -1552,11 +1552,11 @@
           "all": 47
         },
         "HA9920": {
-          "day": 5,
-          "week": 42,
-          "month": 133,
-          "year": 1149,
-          "all": 1149
+          "day": 8,
+          "week": 44,
+          "month": 136,
+          "year": 1152,
+          "all": 1152
         }
       }
     },
@@ -1567,11 +1567,11 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-big_trouble.webp",
       "counts": {
-        "day": 3,
-        "week": 14,
-        "month": 81,
-        "year": 439,
-        "all": 439
+        "day": 4,
+        "week": 15,
+        "month": 82,
+        "year": 440,
+        "all": 440
       },
       "modelCounts": {
         "HA9919": {
@@ -1582,11 +1582,11 @@
           "all": 29
         },
         "HA9920": {
-          "day": 3,
-          "week": 14,
-          "month": 67,
-          "year": 410,
-          "all": 410
+          "day": 4,
+          "week": 15,
+          "month": 68,
+          "year": 411,
+          "all": 411
         }
       }
     },
@@ -1627,11 +1627,11 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-bigbuckhunter.webp",
       "counts": {
-        "day": 13,
-        "week": 20,
-        "month": 101,
-        "year": 730,
-        "all": 730
+        "day": 28,
+        "week": 35,
+        "month": 116,
+        "year": 745,
+        "all": 745
       },
       "modelCounts": {
         "HA9919": {
@@ -1642,11 +1642,11 @@
           "all": 73
         },
         "HA9920": {
-          "day": 13,
-          "week": 20,
-          "month": 93,
-          "year": 657,
-          "all": 657
+          "day": 28,
+          "week": 35,
+          "month": 108,
+          "year": 672,
+          "all": 672
         }
       }
     },
@@ -1777,11 +1777,11 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-blackbeltbally.webp",
       "counts": {
-        "day": 0,
-        "week": 1,
-        "month": 15,
-        "year": 171,
-        "all": 171
+        "day": 1,
+        "week": 2,
+        "month": 16,
+        "year": 172,
+        "all": 172
       },
       "modelCounts": {
         "HA9919": {
@@ -1792,11 +1792,11 @@
           "all": 9
         },
         "HA9920": {
-          "day": 0,
-          "week": 0,
-          "month": 14,
-          "year": 162,
-          "all": 162
+          "day": 1,
+          "week": 1,
+          "month": 15,
+          "year": 163,
+          "all": 163
         }
       }
     },
@@ -1808,7 +1808,7 @@
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-blackknight.webp",
       "counts": {
         "day": 0,
-        "week": 15,
+        "week": 14,
         "month": 112,
         "year": 358,
         "all": 358
@@ -1823,7 +1823,7 @@
         },
         "HA9920": {
           "day": 0,
-          "week": 15,
+          "week": 14,
           "month": 108,
           "year": 345,
           "all": 345
@@ -1898,7 +1898,7 @@
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-blackout.webp",
       "counts": {
         "day": 11,
-        "week": 34,
+        "week": 27,
         "month": 122,
         "year": 307,
         "all": 307
@@ -1913,7 +1913,7 @@
         },
         "HA9920": {
           "day": 11,
-          "week": 34,
+          "week": 27,
           "month": 116,
           "year": 292,
           "all": 292
@@ -1957,11 +1957,11 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-blackrose.webp",
       "counts": {
-        "day": 0,
-        "week": 8,
-        "month": 49,
-        "year": 261,
-        "all": 261
+        "day": 1,
+        "week": 9,
+        "month": 50,
+        "year": 262,
+        "all": 262
       },
       "modelCounts": {
         "HA9919": {
@@ -1972,11 +1972,11 @@
           "all": 24
         },
         "HA9920": {
-          "day": 0,
-          "week": 7,
-          "month": 47,
-          "year": 237,
-          "all": 237
+          "day": 1,
+          "week": 8,
+          "month": 48,
+          "year": 238,
+          "all": 238
         }
       }
     },
@@ -2018,7 +2018,7 @@
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-bop.webp",
       "counts": {
         "day": 7,
-        "week": 29,
+        "week": 28,
         "month": 98,
         "year": 513,
         "all": 513
@@ -2026,7 +2026,7 @@
       "modelCounts": {
         "HA9919": {
           "day": 7,
-          "week": 11,
+          "week": 10,
           "month": 26,
           "year": 57,
           "all": 57
@@ -2107,11 +2107,11 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-btilc.webp",
       "counts": {
-        "day": 0,
-        "week": 11,
-        "month": 61,
-        "year": 649,
-        "all": 649
+        "day": 1,
+        "week": 12,
+        "month": 62,
+        "year": 650,
+        "all": 650
       },
       "modelCounts": {
         "HA9919": {
@@ -2122,11 +2122,11 @@
           "all": 55
         },
         "HA9920": {
-          "day": 0,
-          "week": 10,
-          "month": 58,
-          "year": 594,
-          "all": 594
+          "day": 1,
+          "week": 11,
+          "month": 59,
+          "year": 595,
+          "all": 595
         }
       }
     },
@@ -2168,7 +2168,7 @@
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-bugs.webp",
       "counts": {
         "day": 6,
-        "week": 16,
+        "week": 15,
         "month": 41,
         "year": 336,
         "all": 336
@@ -2183,7 +2183,7 @@
         },
         "HA9920": {
           "day": 0,
-          "week": 9,
+          "week": 8,
           "month": 32,
           "year": 311,
           "all": 311
@@ -2227,11 +2227,11 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-cactuscanyon.webp",
       "counts": {
-        "day": 37,
-        "week": 141,
-        "month": 721,
-        "year": 2614,
-        "all": 2614
+        "day": 18,
+        "week": 147,
+        "month": 728,
+        "year": 2621,
+        "all": 2621
       },
       "modelCounts": {
         "HA9919": {
@@ -2242,11 +2242,11 @@
           "all": 114
         },
         "HA9920": {
-          "day": 37,
-          "week": 132,
-          "month": 677,
-          "year": 2500,
-          "all": 2500
+          "day": 18,
+          "week": 138,
+          "month": 684,
+          "year": 2507,
+          "all": 2507
         }
       }
     },
@@ -2287,11 +2287,11 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-carhop.webp",
       "counts": {
-        "day": 3,
-        "week": 11,
-        "month": 36,
-        "year": 264,
-        "all": 264
+        "day": 4,
+        "week": 12,
+        "month": 37,
+        "year": 265,
+        "all": 265
       },
       "modelCounts": {
         "HA9919": {
@@ -2302,11 +2302,11 @@
           "all": 13
         },
         "HA9920": {
-          "day": 3,
-          "week": 9,
-          "month": 34,
-          "year": 251,
-          "all": 251
+          "day": 4,
+          "week": 10,
+          "month": 35,
+          "year": 252,
+          "all": 252
         }
       }
     },
@@ -2439,7 +2439,7 @@
       "counts": {
         "day": 0,
         "week": 16,
-        "month": 102,
+        "month": 100,
         "year": 574,
         "all": 574
       },
@@ -2447,7 +2447,7 @@
         "HA9919": {
           "day": 0,
           "week": 0,
-          "month": 7,
+          "month": 5,
           "year": 48,
           "all": 48
         },
@@ -2527,7 +2527,7 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-cftbl.webp",
       "counts": {
-        "day": 4,
+        "day": 3,
         "week": 27,
         "month": 103,
         "year": 650,
@@ -2542,7 +2542,7 @@
           "all": 103
         },
         "HA9920": {
-          "day": 2,
+          "day": 1,
           "week": 20,
           "month": 86,
           "year": 547,
@@ -2557,7 +2557,7 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-champpub.webp",
       "counts": {
-        "day": 3,
+        "day": 1,
         "week": 15,
         "month": 30,
         "year": 276,
@@ -2572,7 +2572,7 @@
           "all": 20
         },
         "HA9920": {
-          "day": 3,
+          "day": 1,
           "week": 15,
           "month": 27,
           "year": 256,
@@ -2618,7 +2618,7 @@
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-charliebrownxmas.webp",
       "counts": {
         "day": 14,
-        "week": 137,
+        "week": 126,
         "month": 448,
         "year": 452,
         "all": 452
@@ -2633,7 +2633,7 @@
         },
         "HA9920": {
           "day": 14,
-          "week": 132,
+          "week": 121,
           "month": 424,
           "year": 428,
           "all": 428
@@ -2648,7 +2648,7 @@
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-checkpoint.webp",
       "counts": {
         "day": 0,
-        "week": 4,
+        "week": 2,
         "month": 44,
         "year": 256,
         "all": 256
@@ -2663,7 +2663,7 @@
         },
         "HA9920": {
           "day": 0,
-          "week": 4,
+          "week": 2,
           "month": 44,
           "year": 244,
           "all": 244
@@ -2709,7 +2709,7 @@
       "counts": {
         "day": 0,
         "week": 0,
-        "month": 35,
+        "month": 34,
         "year": 120,
         "all": 120
       },
@@ -2724,7 +2724,7 @@
         "HA9920": {
           "day": 0,
           "week": 0,
-          "month": 35,
+          "month": 34,
           "year": 116,
           "all": 116
         }
@@ -2767,9 +2767,9 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-cirqusvoltaire.webp",
       "counts": {
-        "day": 7,
+        "day": 6,
         "week": 38,
-        "month": 189,
+        "month": 183,
         "year": 1668,
         "all": 1668
       },
@@ -2777,12 +2777,12 @@
         "HA9919": {
           "day": 3,
           "week": 6,
-          "month": 21,
+          "month": 15,
           "year": 124,
           "all": 124
         },
         "HA9920": {
-          "day": 4,
+          "day": 3,
           "week": 32,
           "month": 168,
           "year": 1544,
@@ -2917,22 +2917,22 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-congo.webp",
       "counts": {
-        "day": 5,
-        "week": 20,
-        "month": 366,
-        "year": 1258,
-        "all": 1258
+        "day": 2,
+        "week": 22,
+        "month": 368,
+        "year": 1260,
+        "all": 1260
       },
       "modelCounts": {
         "HA9919": {
-          "day": 0,
-          "week": 0,
-          "month": 18,
-          "year": 61,
-          "all": 61
+          "day": 2,
+          "week": 2,
+          "month": 20,
+          "year": 63,
+          "all": 63
         },
         "HA9920": {
-          "day": 5,
+          "day": 0,
           "week": 20,
           "month": 348,
           "year": 1197,
@@ -3008,7 +3008,7 @@
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-creepshow.webp",
       "counts": {
         "day": 7,
-        "week": 71,
+        "week": 70,
         "month": 173,
         "year": 205,
         "all": 205
@@ -3023,7 +3023,7 @@
         },
         "HA9920": {
           "day": 7,
-          "week": 69,
+          "week": 68,
           "month": 166,
           "year": 198,
           "all": 198
@@ -3067,11 +3067,11 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-crystalpalace.webp",
       "counts": {
-        "day": 4,
-        "week": 46,
-        "month": 125,
-        "year": 172,
-        "all": 172
+        "day": 5,
+        "week": 44,
+        "month": 126,
+        "year": 173,
+        "all": 173
       },
       "modelCounts": {
         "HA9919": {
@@ -3082,11 +3082,11 @@
           "all": 5
         },
         "HA9920": {
-          "day": 4,
-          "week": 43,
-          "month": 120,
-          "year": 167,
-          "all": 167
+          "day": 5,
+          "week": 41,
+          "month": 121,
+          "year": 168,
+          "all": 168
         }
       }
     },
@@ -3127,8 +3127,8 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-cupheadpropup.webp",
       "counts": {
-        "day": 14,
-        "week": 76,
+        "day": 13,
+        "week": 72,
         "month": 164,
         "year": 183,
         "all": 183
@@ -3142,8 +3142,8 @@
           "all": 14
         },
         "HA9920": {
-          "day": 10,
-          "week": 67,
+          "day": 9,
+          "week": 63,
           "month": 150,
           "year": 169,
           "all": 169
@@ -3188,7 +3188,7 @@
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-daredevil.webp",
       "counts": {
         "day": 1,
-        "week": 29,
+        "week": 23,
         "month": 104,
         "year": 494,
         "all": 494
@@ -3196,14 +3196,14 @@
       "modelCounts": {
         "HA9919": {
           "day": 0,
-          "week": 14,
+          "week": 9,
           "month": 19,
           "year": 58,
           "all": 58
         },
         "HA9920": {
           "day": 1,
-          "week": 15,
+          "week": 14,
           "month": 85,
           "year": 436,
           "all": 436
@@ -3218,7 +3218,7 @@
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-darkchaos.webp",
       "counts": {
         "day": 5,
-        "week": 19,
+        "week": 18,
         "month": 85,
         "year": 460,
         "all": 460
@@ -3233,7 +3233,7 @@
         },
         "HA9920": {
           "day": 5,
-          "week": 18,
+          "week": 17,
           "month": 72,
           "year": 416,
           "all": 416
@@ -3247,11 +3247,11 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-darkestdungeon.webp",
       "counts": {
-        "day": 5,
+        "day": 7,
         "week": 16,
-        "month": 120,
-        "year": 839,
-        "all": 839
+        "month": 122,
+        "year": 841,
+        "all": 841
       },
       "modelCounts": {
         "HA9919": {
@@ -3262,11 +3262,11 @@
           "all": 78
         },
         "HA9920": {
-          "day": 4,
+          "day": 6,
           "week": 14,
-          "month": 111,
-          "year": 761,
-          "all": 761
+          "month": 113,
+          "year": 763,
+          "all": 763
         }
       }
     },
@@ -3398,7 +3398,7 @@
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-deadpool.webp",
       "counts": {
         "day": 6,
-        "week": 39,
+        "week": 37,
         "month": 187,
         "year": 1077,
         "all": 1077
@@ -3413,7 +3413,7 @@
         },
         "HA9920": {
           "day": 6,
-          "week": 38,
+          "week": 36,
           "month": 175,
           "year": 984,
           "all": 984
@@ -3427,11 +3427,11 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-defleppard.webp",
       "counts": {
-        "day": 7,
-        "week": 32,
-        "month": 250,
-        "year": 626,
-        "all": 626
+        "day": 8,
+        "week": 33,
+        "month": 251,
+        "year": 627,
+        "all": 627
       },
       "modelCounts": {
         "HA9919": {
@@ -3442,11 +3442,11 @@
           "all": 40
         },
         "HA9920": {
-          "day": 4,
-          "week": 27,
-          "month": 236,
-          "year": 586,
-          "all": 586
+          "day": 5,
+          "week": 28,
+          "month": 237,
+          "year": 587,
+          "all": 587
         }
       }
     },
@@ -3458,7 +3458,7 @@
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-demoman.webp",
       "counts": {
         "day": 7,
-        "week": 31,
+        "week": 30,
         "month": 115,
         "year": 575,
         "all": 575
@@ -3473,7 +3473,7 @@
         },
         "HA9920": {
           "day": 7,
-          "week": 31,
+          "week": 30,
           "month": 86,
           "year": 531,
           "all": 531
@@ -3548,7 +3548,7 @@
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-diablo.webp",
       "counts": {
         "day": 1,
-        "week": 7,
+        "week": 6,
         "month": 46,
         "year": 149,
         "all": 149
@@ -3563,7 +3563,7 @@
         },
         "HA9920": {
           "day": 1,
-          "week": 7,
+          "week": 6,
           "month": 42,
           "year": 130,
           "all": 130
@@ -3607,7 +3607,7 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-diner.webp",
       "counts": {
-        "day": 27,
+        "day": 24,
         "week": 53,
         "month": 131,
         "year": 1824,
@@ -3622,7 +3622,7 @@
           "all": 87
         },
         "HA9920": {
-          "day": 27,
+          "day": 24,
           "week": 53,
           "month": 119,
           "year": 1737,
@@ -3638,7 +3638,7 @@
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-dirtyharry.webp",
       "counts": {
         "day": 5,
-        "week": 32,
+        "week": 29,
         "month": 83,
         "year": 492,
         "all": 492
@@ -3653,7 +3653,7 @@
         },
         "HA9920": {
           "day": 5,
-          "week": 31,
+          "week": 28,
           "month": 82,
           "year": 477,
           "all": 477
@@ -3667,11 +3667,11 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-doctorwho.webp",
       "counts": {
-        "day": 2,
-        "week": 9,
-        "month": 51,
-        "year": 348,
-        "all": 348
+        "day": 3,
+        "week": 10,
+        "month": 52,
+        "year": 349,
+        "all": 349
       },
       "modelCounts": {
         "HA9919": {
@@ -3682,11 +3682,11 @@
           "all": 10
         },
         "HA9920": {
-          "day": 2,
-          "week": 9,
-          "month": 49,
-          "year": 338,
-          "all": 338
+          "day": 3,
+          "week": 10,
+          "month": 50,
+          "year": 339,
+          "all": 339
         }
       }
     },
@@ -3789,7 +3789,7 @@
       "counts": {
         "day": 0,
         "week": 5,
-        "month": 106,
+        "month": 86,
         "year": 525,
         "all": 525
       },
@@ -3804,7 +3804,7 @@
         "HA9920": {
           "day": 0,
           "week": 4,
-          "month": 105,
+          "month": 85,
           "year": 507,
           "all": 507
         }
@@ -3877,8 +3877,8 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-dragonslair.webp",
       "counts": {
-        "day": 13,
-        "week": 109,
+        "day": 12,
+        "week": 108,
         "month": 232,
         "year": 342,
         "all": 342
@@ -3892,8 +3892,8 @@
           "all": 14
         },
         "HA9920": {
-          "day": 9,
-          "week": 99,
+          "day": 8,
+          "week": 98,
           "month": 218,
           "year": 328,
           "all": 328
@@ -3939,7 +3939,7 @@
       "counts": {
         "day": 2,
         "week": 8,
-        "month": 61,
+        "month": 60,
         "year": 176,
         "all": 176
       },
@@ -3954,7 +3954,7 @@
         "HA9920": {
           "day": 2,
           "week": 6,
-          "month": 49,
+          "month": 48,
           "year": 154,
           "all": 154
         }
@@ -3968,7 +3968,7 @@
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-dukesofhazzard.webp",
       "counts": {
         "day": 10,
-        "week": 16,
+        "week": 13,
         "month": 120,
         "year": 927,
         "all": 927
@@ -3983,7 +3983,7 @@
         },
         "HA9920": {
           "day": 10,
-          "week": 16,
+          "week": 13,
           "month": 77,
           "year": 836,
           "all": 836
@@ -3998,7 +3998,7 @@
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-dune.webp",
       "counts": {
         "day": 3,
-        "week": 15,
+        "week": 14,
         "month": 130,
         "year": 314,
         "all": 314
@@ -4013,7 +4013,7 @@
         },
         "HA9920": {
           "day": 3,
-          "week": 15,
+          "week": 14,
           "month": 130,
           "year": 300,
           "all": 300
@@ -4087,11 +4087,11 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-eightballdeluxe.webp",
       "counts": {
-        "day": 7,
-        "week": 32,
-        "month": 262,
-        "year": 389,
-        "all": 389
+        "day": 5,
+        "week": 33,
+        "month": 263,
+        "year": 390,
+        "all": 390
       },
       "modelCounts": {
         "HA9919": {
@@ -4102,11 +4102,11 @@
           "all": 20
         },
         "HA9920": {
-          "day": 7,
-          "week": 29,
-          "month": 244,
-          "year": 369,
-          "all": 369
+          "day": 5,
+          "week": 30,
+          "month": 245,
+          "year": 370,
+          "all": 370
         }
       }
     },
@@ -4147,11 +4147,11 @@
       "nsfw": true,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-elvirashouseofhorrors.webp",
       "counts": {
-        "day": 6,
+        "day": 7,
         "week": 37,
-        "month": 305,
-        "year": 357,
-        "all": 357
+        "month": 306,
+        "year": 358,
+        "all": 358
       },
       "modelCounts": {
         "HA9919": {
@@ -4162,11 +4162,11 @@
           "all": 21
         },
         "HA9920": {
-          "day": 6,
+          "day": 7,
           "week": 35,
-          "month": 286,
-          "year": 336,
-          "all": 336
+          "month": 287,
+          "year": 337,
+          "all": 337
         }
       }
     },
@@ -4507,7 +4507,7 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-firepower.webp",
       "counts": {
-        "day": 2,
+        "day": 1,
         "week": 15,
         "month": 68,
         "year": 331,
@@ -4522,7 +4522,7 @@
           "all": 24
         },
         "HA9920": {
-          "day": 1,
+          "day": 0,
           "week": 14,
           "month": 64,
           "year": 307,
@@ -4658,7 +4658,7 @@
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-flintstones.webp",
       "counts": {
         "day": 5,
-        "week": 22,
+        "week": 21,
         "month": 71,
         "year": 593,
         "all": 593
@@ -4673,7 +4673,7 @@
         },
         "HA9920": {
           "day": 5,
-          "week": 21,
+          "week": 20,
           "month": 66,
           "year": 556,
           "all": 556
@@ -4777,11 +4777,11 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-freddysnm.webp",
       "counts": {
-        "day": 2,
-        "week": 6,
-        "month": 27,
-        "year": 292,
-        "all": 292
+        "day": 3,
+        "week": 7,
+        "month": 28,
+        "year": 293,
+        "all": 293
       },
       "modelCounts": {
         "HA9919": {
@@ -4792,11 +4792,11 @@
           "all": 24
         },
         "HA9920": {
-          "day": 2,
-          "week": 6,
-          "month": 20,
-          "year": 268,
-          "all": 268
+          "day": 3,
+          "week": 7,
+          "month": 21,
+          "year": 269,
+          "all": 269
         }
       }
     },
@@ -4989,7 +4989,7 @@
       "counts": {
         "day": 0,
         "week": 10,
-        "month": 42,
+        "month": 41,
         "year": 148,
         "all": 148
       },
@@ -4997,7 +4997,7 @@
         "HA9919": {
           "day": 0,
           "week": 0,
-          "month": 2,
+          "month": 1,
           "year": 5,
           "all": 5
         },
@@ -5017,11 +5017,11 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-getaway.webp",
       "counts": {
-        "day": 0,
-        "week": 18,
-        "month": 208,
-        "year": 647,
-        "all": 647
+        "day": 2,
+        "week": 20,
+        "month": 210,
+        "year": 649,
+        "all": 649
       },
       "modelCounts": {
         "HA9919": {
@@ -5032,11 +5032,11 @@
           "all": 48
         },
         "HA9920": {
-          "day": 0,
-          "week": 16,
-          "month": 194,
-          "year": 599,
-          "all": 599
+          "day": 2,
+          "week": 18,
+          "month": 196,
+          "year": 601,
+          "all": 601
         }
       }
     },
@@ -5167,7 +5167,7 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-gnrle.webp",
       "counts": {
-        "day": 4,
+        "day": 3,
         "week": 19,
         "month": 81,
         "year": 588,
@@ -5182,7 +5182,7 @@
           "all": 41
         },
         "HA9920": {
-          "day": 4,
+          "day": 3,
           "week": 16,
           "month": 75,
           "year": 547,
@@ -5379,7 +5379,7 @@
       "counts": {
         "day": 0,
         "week": 2,
-        "month": 20,
+        "month": 19,
         "year": 116,
         "all": 116
       },
@@ -5387,7 +5387,7 @@
         "HA9919": {
           "day": 0,
           "week": 1,
-          "month": 11,
+          "month": 10,
           "year": 19,
           "all": 19
         },
@@ -5407,9 +5407,9 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-gorgar.webp",
       "counts": {
-        "day": 2,
+        "day": 0,
         "week": 15,
-        "month": 81,
+        "month": 79,
         "year": 444,
         "all": 444
       },
@@ -5417,14 +5417,14 @@
         "HA9919": {
           "day": 0,
           "week": 0,
-          "month": 2,
+          "month": 1,
           "year": 6,
           "all": 6
         },
         "HA9920": {
-          "day": 2,
+          "day": 0,
           "week": 15,
-          "month": 79,
+          "month": 78,
           "year": 438,
           "all": 438
         }
@@ -5437,11 +5437,11 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-gorillaz.webp",
       "counts": {
-        "day": 3,
+        "day": 4,
         "week": 26,
-        "month": 103,
-        "year": 142,
-        "all": 142
+        "month": 104,
+        "year": 143,
+        "all": 143
       },
       "modelCounts": {
         "HA9919": {
@@ -5452,11 +5452,11 @@
           "all": 8
         },
         "HA9920": {
-          "day": 2,
+          "day": 3,
           "week": 21,
-          "month": 95,
-          "year": 134,
-          "all": 134
+          "month": 96,
+          "year": 135,
+          "all": 135
         }
       }
     },
@@ -5469,7 +5469,7 @@
       "counts": {
         "day": 3,
         "week": 20,
-        "month": 84,
+        "month": 82,
         "year": 767,
         "all": 767
       },
@@ -5477,7 +5477,7 @@
         "HA9919": {
           "day": 0,
           "week": 3,
-          "month": 9,
+          "month": 7,
           "year": 44,
           "all": 44
         },
@@ -5589,7 +5589,7 @@
       "counts": {
         "day": 5,
         "week": 25,
-        "month": 163,
+        "month": 160,
         "year": 503,
         "all": 503
       },
@@ -5597,14 +5597,14 @@
         "HA9919": {
           "day": 0,
           "week": 0,
-          "month": 16,
+          "month": 15,
           "year": 26,
           "all": 26
         },
         "HA9920": {
           "day": 5,
           "week": 25,
-          "month": 147,
+          "month": 145,
           "year": 477,
           "all": 477
         }
@@ -5618,7 +5618,7 @@
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-grinchxmas.webp",
       "counts": {
         "day": 3,
-        "week": 53,
+        "week": 47,
         "month": 180,
         "year": 180,
         "all": 180
@@ -5633,7 +5633,7 @@
         },
         "HA9920": {
           "day": 2,
-          "week": 46,
+          "week": 40,
           "month": 167,
           "year": 167,
           "all": 167
@@ -5767,26 +5767,26 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-hauntedhouse.webp",
       "counts": {
-        "day": 1,
-        "week": 11,
-        "month": 44,
-        "year": 322,
-        "all": 322
+        "day": 2,
+        "week": 13,
+        "month": 46,
+        "year": 324,
+        "all": 324
       },
       "modelCounts": {
         "HA9919": {
-          "day": 1,
+          "day": 0,
           "week": 1,
           "month": 2,
           "year": 61,
           "all": 61
         },
         "HA9920": {
-          "day": 0,
-          "week": 10,
-          "month": 42,
-          "year": 261,
-          "all": 261
+          "day": 2,
+          "week": 12,
+          "month": 44,
+          "year": 263,
+          "all": 263
         }
       }
     },
@@ -5797,7 +5797,7 @@
       "nsfw": true,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-heavymetalfantasy.webp",
       "counts": {
-        "day": 2,
+        "day": 0,
         "week": 7,
         "month": 81,
         "year": 393,
@@ -5812,7 +5812,7 @@
           "all": 6
         },
         "HA9920": {
-          "day": 2,
+          "day": 0,
           "week": 5,
           "month": 78,
           "year": 387,
@@ -5977,7 +5977,7 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-hook.webp",
       "counts": {
-        "day": 4,
+        "day": 0,
         "week": 12,
         "month": 41,
         "year": 452,
@@ -5992,7 +5992,7 @@
           "all": 51
         },
         "HA9920": {
-          "day": 4,
+          "day": 0,
           "week": 12,
           "month": 40,
           "year": 401,
@@ -6007,11 +6007,11 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-hpgof.webp",
       "counts": {
-        "day": 15,
-        "week": 31,
-        "month": 110,
-        "year": 765,
-        "all": 765
+        "day": 17,
+        "week": 33,
+        "month": 109,
+        "year": 767,
+        "all": 767
       },
       "modelCounts": {
         "HA9919": {
@@ -6022,11 +6022,11 @@
           "all": 65
         },
         "HA9920": {
-          "day": 10,
-          "week": 25,
-          "month": 101,
-          "year": 700,
-          "all": 700
+          "day": 12,
+          "week": 27,
+          "month": 100,
+          "year": 702,
+          "all": 702
         }
       }
     },
@@ -6157,11 +6157,11 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-incrediblehulk.webp",
       "counts": {
-        "day": 1,
-        "week": 14,
-        "month": 48,
-        "year": 247,
-        "all": 247
+        "day": 2,
+        "week": 15,
+        "month": 49,
+        "year": 248,
+        "all": 248
       },
       "modelCounts": {
         "HA9919": {
@@ -6172,11 +6172,11 @@
           "all": 6
         },
         "HA9920": {
-          "day": 0,
-          "week": 12,
-          "month": 46,
-          "year": 241,
-          "all": 241
+          "day": 1,
+          "week": 13,
+          "month": 47,
+          "year": 242,
+          "all": 242
         }
       }
     },
@@ -6218,8 +6218,8 @@
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-indianajonestpa.webp",
       "counts": {
         "day": 8,
-        "week": 47,
-        "month": 216,
+        "week": 46,
+        "month": 214,
         "year": 1225,
         "all": 1225
       },
@@ -6233,8 +6233,8 @@
         },
         "HA9920": {
           "day": 7,
-          "week": 44,
-          "month": 202,
+          "week": 43,
+          "month": 200,
           "year": 1168,
           "all": 1168
         }
@@ -6247,11 +6247,11 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-indy500.webp",
       "counts": {
-        "day": 4,
-        "week": 45,
-        "month": 170,
-        "year": 195,
-        "all": 195
+        "day": 5,
+        "week": 43,
+        "month": 171,
+        "year": 196,
+        "all": 196
       },
       "modelCounts": {
         "HA9919": {
@@ -6262,11 +6262,11 @@
           "all": 4
         },
         "HA9920": {
-          "day": 4,
-          "week": 44,
-          "month": 166,
-          "year": 191,
-          "all": 191
+          "day": 5,
+          "week": 42,
+          "month": 167,
+          "year": 192,
+          "all": 192
         }
       }
     },
@@ -6278,7 +6278,7 @@
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-indylastmovie.webp",
       "counts": {
         "day": 0,
-        "week": 4,
+        "week": 3,
         "month": 18,
         "year": 195,
         "all": 195
@@ -6293,7 +6293,7 @@
         },
         "HA9920": {
           "day": 0,
-          "week": 3,
+          "week": 2,
           "month": 17,
           "year": 183,
           "all": 183
@@ -6307,11 +6307,11 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-ironmaidenlotb.webp",
       "counts": {
-        "day": 7,
-        "week": 47,
-        "month": 241,
-        "year": 1259,
-        "all": 1259
+        "day": 8,
+        "week": 48,
+        "month": 242,
+        "year": 1260,
+        "all": 1260
       },
       "modelCounts": {
         "HA9919": {
@@ -6322,11 +6322,11 @@
           "all": 44
         },
         "HA9920": {
-          "day": 7,
-          "week": 41,
-          "month": 230,
-          "year": 1215,
-          "all": 1215
+          "day": 8,
+          "week": 42,
+          "month": 231,
+          "year": 1216,
+          "all": 1216
         }
       }
     },
@@ -6369,7 +6369,7 @@
       "counts": {
         "day": 1,
         "week": 7,
-        "month": 105,
+        "month": 102,
         "year": 791,
         "all": 791
       },
@@ -6377,7 +6377,7 @@
         "HA9919": {
           "day": 0,
           "week": 0,
-          "month": 12,
+          "month": 9,
           "year": 47,
           "all": 47
         },
@@ -6397,11 +6397,11 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-itpinballmadnesspup.webp",
       "counts": {
-        "day": 1,
-        "week": 7,
-        "month": 49,
-        "year": 613,
-        "all": 613
+        "day": 2,
+        "week": 8,
+        "month": 50,
+        "year": 614,
+        "all": 614
       },
       "modelCounts": {
         "HA9919": {
@@ -6412,11 +6412,11 @@
           "all": 28
         },
         "HA9920": {
-          "day": 1,
-          "week": 7,
-          "month": 47,
-          "year": 585,
-          "all": 585
+          "day": 2,
+          "week": 8,
+          "month": 48,
+          "year": 586,
+          "all": 586
         }
       }
     },
@@ -6428,7 +6428,7 @@
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-jackbot.webp",
       "counts": {
         "day": 0,
-        "week": 4,
+        "week": 3,
         "month": 61,
         "year": 363,
         "all": 363
@@ -6443,7 +6443,7 @@
         },
         "HA9920": {
           "day": 0,
-          "week": 4,
+          "week": 3,
           "month": 60,
           "year": 294,
           "all": 294
@@ -6457,11 +6457,11 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-jacksopen.webp",
       "counts": {
-        "day": 0,
-        "week": 9,
-        "month": 58,
-        "year": 272,
-        "all": 272
+        "day": 11,
+        "week": 20,
+        "month": 69,
+        "year": 283,
+        "all": 283
       },
       "modelCounts": {
         "HA9919": {
@@ -6472,11 +6472,11 @@
           "all": 8
         },
         "HA9920": {
-          "day": 0,
-          "week": 6,
-          "month": 54,
-          "year": 264,
-          "all": 264
+          "day": 11,
+          "week": 17,
+          "month": 65,
+          "year": 275,
+          "all": 275
         }
       }
     },
@@ -6517,9 +6517,9 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-jamesbond007.webp",
       "counts": {
-        "day": 5,
+        "day": 4,
         "week": 18,
-        "month": 63,
+        "month": 62,
         "year": 422,
         "all": 422
       },
@@ -6532,9 +6532,9 @@
           "all": 13
         },
         "HA9920": {
-          "day": 5,
+          "day": 4,
           "week": 18,
-          "month": 62,
+          "month": 61,
           "year": 409,
           "all": 409
         }
@@ -6547,26 +6547,26 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-jaws50th.webp",
       "counts": {
-        "day": 2,
+        "day": 3,
         "week": 16,
-        "month": 82,
-        "year": 543,
-        "all": 543
+        "month": 83,
+        "year": 544,
+        "all": 544
       },
       "modelCounts": {
         "HA9919": {
           "day": 0,
-          "week": 4,
+          "week": 3,
           "month": 17,
           "year": 60,
           "all": 60
         },
         "HA9920": {
-          "day": 2,
-          "week": 12,
-          "month": 65,
-          "year": 483,
-          "all": 483
+          "day": 3,
+          "week": 13,
+          "month": 66,
+          "year": 484,
+          "all": 484
         }
       }
     },
@@ -6608,7 +6608,7 @@
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-johnwick.webp",
       "counts": {
         "day": 6,
-        "week": 28,
+        "week": 25,
         "month": 117,
         "year": 932,
         "all": 932
@@ -6623,7 +6623,7 @@
         },
         "HA9920": {
           "day": 6,
-          "week": 24,
+          "week": 21,
           "month": 109,
           "year": 881,
           "all": 881
@@ -6637,7 +6637,7 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-jpali.webp",
       "counts": {
-        "day": 1,
+        "day": 0,
         "week": 6,
         "month": 20,
         "year": 223,
@@ -6652,7 +6652,7 @@
           "all": 9
         },
         "HA9920": {
-          "day": 1,
+          "day": 0,
           "week": 5,
           "month": 17,
           "year": 214,
@@ -6789,9 +6789,9 @@
       "counts": {
         "day": 10,
         "week": 36,
-        "month": 139,
-        "year": 771,
-        "all": 771
+        "month": 140,
+        "year": 772,
+        "all": 772
       },
       "modelCounts": {
         "HA9919": {
@@ -6804,9 +6804,9 @@
         "HA9920": {
           "day": 8,
           "week": 33,
-          "month": 130,
-          "year": 729,
-          "all": 729
+          "month": 131,
+          "year": 730,
+          "all": 730
         }
       }
     },
@@ -6847,11 +6847,11 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-jplordoftherings.webp",
       "counts": {
-        "day": 24,
-        "week": 62,
-        "month": 150,
-        "year": 810,
-        "all": 810
+        "day": 27,
+        "week": 65,
+        "month": 151,
+        "year": 813,
+        "all": 813
       },
       "modelCounts": {
         "HA9919": {
@@ -6862,11 +6862,11 @@
           "all": 56
         },
         "HA9920": {
-          "day": 24,
-          "week": 61,
-          "month": 146,
-          "year": 754,
-          "all": 754
+          "day": 27,
+          "week": 64,
+          "month": 147,
+          "year": 757,
+          "all": 757
         }
       }
     },
@@ -6908,8 +6908,8 @@
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-jppokemon.webp",
       "counts": {
         "day": 4,
-        "week": 17,
-        "month": 163,
+        "week": 16,
+        "month": 160,
         "year": 606,
         "all": 606
       },
@@ -6923,8 +6923,8 @@
         },
         "HA9920": {
           "day": 4,
-          "week": 17,
-          "month": 146,
+          "week": 16,
+          "month": 143,
           "year": 544,
           "all": 544
         }
@@ -6969,7 +6969,7 @@
       "counts": {
         "day": 2,
         "week": 25,
-        "month": 166,
+        "month": 164,
         "year": 961,
         "all": 961
       },
@@ -6977,7 +6977,7 @@
         "HA9919": {
           "day": 0,
           "week": 6,
-          "month": 15,
+          "month": 13,
           "year": 67,
           "all": 67
         },
@@ -6997,7 +6997,7 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-jpsnascar.webp",
       "counts": {
-        "day": 1,
+        "day": 0,
         "week": 2,
         "month": 20,
         "year": 110,
@@ -7012,7 +7012,7 @@
           "all": 13
         },
         "HA9920": {
-          "day": 1,
+          "day": 0,
           "week": 2,
           "month": 11,
           "year": 97,
@@ -7119,7 +7119,7 @@
       "counts": {
         "day": 1,
         "week": 6,
-        "month": 70,
+        "month": 69,
         "year": 651,
         "all": 651
       },
@@ -7134,7 +7134,7 @@
         "HA9920": {
           "day": 1,
           "week": 5,
-          "month": 65,
+          "month": 64,
           "year": 610,
           "all": 610
         }
@@ -7297,11 +7297,11 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-kiss.webp",
       "counts": {
-        "day": 2,
-        "week": 24,
+        "day": 3,
+        "week": 23,
         "month": 148,
-        "year": 406,
-        "all": 406
+        "year": 407,
+        "all": 407
       },
       "modelCounts": {
         "HA9919": {
@@ -7312,11 +7312,11 @@
           "all": 15
         },
         "HA9920": {
-          "day": 2,
-          "week": 22,
+          "day": 3,
+          "week": 21,
           "month": 142,
-          "year": 391,
-          "all": 391
+          "year": 392,
+          "all": 392
         }
       }
     },
@@ -7329,7 +7329,7 @@
       "counts": {
         "day": 0,
         "week": 5,
-        "month": 35,
+        "month": 34,
         "year": 346,
         "all": 346
       },
@@ -7344,7 +7344,7 @@
         "HA9920": {
           "day": 0,
           "week": 5,
-          "month": 34,
+          "month": 33,
           "year": 339,
           "all": 339
         }
@@ -7417,7 +7417,7 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-lasercue.webp",
       "counts": {
-        "day": 2,
+        "day": 1,
         "week": 37,
         "month": 126,
         "year": 157,
@@ -7432,7 +7432,7 @@
           "all": 3
         },
         "HA9920": {
-          "day": 2,
+          "day": 1,
           "week": 34,
           "month": 123,
           "year": 154,
@@ -7508,7 +7508,7 @@
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-lethalweapon3.webp",
       "counts": {
         "day": 2,
-        "week": 23,
+        "week": 16,
         "month": 62,
         "year": 398,
         "all": 398
@@ -7523,7 +7523,7 @@
         },
         "HA9920": {
           "day": 0,
-          "week": 21,
+          "week": 14,
           "month": 58,
           "year": 374,
           "all": 374
@@ -7537,11 +7537,11 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-lordoftheringsvalinor.webp",
       "counts": {
-        "day": 14,
-        "week": 62,
-        "month": 370,
-        "year": 1419,
-        "all": 1419
+        "day": 11,
+        "week": 58,
+        "month": 369,
+        "year": 1420,
+        "all": 1420
       },
       "modelCounts": {
         "HA9919": {
@@ -7552,11 +7552,11 @@
           "all": 62
         },
         "HA9920": {
-          "day": 14,
-          "week": 51,
-          "month": 355,
-          "year": 1357,
-          "all": 1357
+          "day": 11,
+          "week": 47,
+          "month": 354,
+          "year": 1358,
+          "all": 1358
         }
       }
     },
@@ -7718,15 +7718,15 @@
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-mandalorian.webp",
       "counts": {
         "day": 1,
-        "week": 17,
-        "month": 132,
+        "week": 16,
+        "month": 130,
         "year": 338,
         "all": 338
       },
       "modelCounts": {
         "HA9919": {
           "day": 0,
-          "week": 1,
+          "week": 0,
           "month": 7,
           "year": 22,
           "all": 22
@@ -7734,7 +7734,7 @@
         "HA9920": {
           "day": 1,
           "week": 16,
-          "month": 125,
+          "month": 123,
           "year": 316,
           "all": 316
         }
@@ -7779,7 +7779,7 @@
       "counts": {
         "day": 0,
         "week": 8,
-        "month": 62,
+        "month": 61,
         "year": 570,
         "all": 570
       },
@@ -7794,7 +7794,7 @@
         "HA9920": {
           "day": 0,
           "week": 7,
-          "month": 57,
+          "month": 56,
           "year": 531,
           "all": 531
         }
@@ -7807,11 +7807,11 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-matahari.webp",
       "counts": {
-        "day": 4,
-        "week": 17,
-        "month": 54,
-        "year": 428,
-        "all": 428
+        "day": 5,
+        "week": 16,
+        "month": 55,
+        "year": 429,
+        "all": 429
       },
       "modelCounts": {
         "HA9919": {
@@ -7822,11 +7822,11 @@
           "all": 21
         },
         "HA9920": {
-          "day": 4,
-          "week": 17,
-          "month": 54,
-          "year": 407,
-          "all": 407
+          "day": 5,
+          "week": 16,
+          "month": 55,
+          "year": 408,
+          "all": 408
         }
       }
     },
@@ -7927,8 +7927,8 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-metallicapremium.webp",
       "counts": {
-        "day": 18,
-        "week": 78,
+        "day": 17,
+        "week": 76,
         "month": 206,
         "year": 1603,
         "all": 1603
@@ -7942,8 +7942,8 @@
           "all": 119
         },
         "HA9920": {
-          "day": 12,
-          "week": 71,
+          "day": 11,
+          "week": 69,
           "month": 147,
           "year": 1484,
           "all": 1484
@@ -8018,7 +8018,7 @@
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-mfdoom.webp",
       "counts": {
         "day": 1,
-        "week": 11,
+        "week": 10,
         "month": 38,
         "year": 335,
         "all": 335
@@ -8033,7 +8033,7 @@
         },
         "HA9920": {
           "day": 1,
-          "week": 4,
+          "week": 3,
           "month": 31,
           "year": 307,
           "all": 307
@@ -8049,7 +8049,7 @@
       "counts": {
         "day": 2,
         "week": 14,
-        "month": 76,
+        "month": 74,
         "year": 439,
         "all": 439
       },
@@ -8064,7 +8064,7 @@
         "HA9920": {
           "day": 2,
           "week": 14,
-          "month": 67,
+          "month": 65,
           "year": 412,
           "all": 412
         }
@@ -8139,7 +8139,7 @@
       "counts": {
         "day": 0,
         "week": 4,
-        "month": 24,
+        "month": 23,
         "year": 149,
         "all": 149
       },
@@ -8147,7 +8147,7 @@
         "HA9919": {
           "day": 0,
           "week": 0,
-          "month": 1,
+          "month": 0,
           "year": 11,
           "all": 11
         },
@@ -8168,7 +8168,7 @@
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-mm.webp",
       "counts": {
         "day": 7,
-        "week": 77,
+        "week": 70,
         "month": 347,
         "year": 1453,
         "all": 1453
@@ -8183,7 +8183,7 @@
         },
         "HA9920": {
           "day": 5,
-          "week": 64,
+          "week": 57,
           "month": 316,
           "year": 1259,
           "all": 1259
@@ -8228,7 +8228,7 @@
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-monopoly.webp",
       "counts": {
         "day": 15,
-        "week": 146,
+        "week": 145,
         "month": 703,
         "year": 839,
         "all": 839
@@ -8243,7 +8243,7 @@
         },
         "HA9920": {
           "day": 15,
-          "week": 144,
+          "week": 143,
           "month": 683,
           "year": 811,
           "all": 811
@@ -8257,11 +8257,11 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-monsterbashreskin.webp",
       "counts": {
-        "day": 15,
-        "week": 61,
-        "month": 192,
-        "year": 1256,
-        "all": 1256
+        "day": 20,
+        "week": 64,
+        "month": 197,
+        "year": 1261,
+        "all": 1261
       },
       "modelCounts": {
         "HA9919": {
@@ -8272,11 +8272,11 @@
           "all": 151
         },
         "HA9920": {
-          "day": 15,
-          "week": 56,
-          "month": 180,
-          "year": 1105,
-          "all": 1105
+          "day": 20,
+          "week": 59,
+          "month": 185,
+          "year": 1110,
+          "all": 1110
         }
       }
     },
@@ -8287,11 +8287,11 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-motu.webp",
       "counts": {
-        "day": 11,
-        "week": 85,
-        "month": 190,
-        "year": 238,
-        "all": 238
+        "day": 12,
+        "week": 84,
+        "month": 192,
+        "year": 240,
+        "all": 240
       },
       "modelCounts": {
         "HA9919": {
@@ -8302,11 +8302,11 @@
           "all": 15
         },
         "HA9920": {
-          "day": 11,
-          "week": 80,
-          "month": 177,
-          "year": 223,
-          "all": 223
+          "day": 12,
+          "week": 79,
+          "month": 179,
+          "year": 225,
+          "all": 225
         }
       }
     },
@@ -8379,7 +8379,7 @@
       "counts": {
         "day": 2,
         "week": 13,
-        "month": 86,
+        "month": 85,
         "year": 787,
         "all": 787
       },
@@ -8394,7 +8394,7 @@
         "HA9920": {
           "day": 2,
           "week": 12,
-          "month": 80,
+          "month": 79,
           "year": 738,
           "all": 738
         }
@@ -8437,11 +8437,11 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-nascar.webp",
       "counts": {
-        "day": 1,
-        "week": 16,
-        "month": 99,
-        "year": 460,
-        "all": 460
+        "day": 3,
+        "week": 18,
+        "month": 101,
+        "year": 462,
+        "all": 462
       },
       "modelCounts": {
         "HA9919": {
@@ -8452,11 +8452,11 @@
           "all": 17
         },
         "HA9920": {
-          "day": 1,
-          "week": 14,
-          "month": 95,
-          "year": 443,
-          "all": 443
+          "day": 3,
+          "week": 16,
+          "month": 97,
+          "year": 445,
+          "all": 445
         }
       }
     },
@@ -8497,7 +8497,7 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-nbafastbreak.webp",
       "counts": {
-        "day": 28,
+        "day": 27,
         "week": 41,
         "month": 146,
         "year": 916,
@@ -8512,7 +8512,7 @@
           "all": 88
         },
         "HA9920": {
-          "day": 27,
+          "day": 26,
           "week": 40,
           "month": 141,
           "year": 828,
@@ -8558,7 +8558,7 @@
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-nofear.webp",
       "counts": {
         "day": 2,
-        "week": 23,
+        "week": 21,
         "month": 51,
         "year": 392,
         "all": 392
@@ -8573,7 +8573,7 @@
         },
         "HA9920": {
           "day": 2,
-          "week": 23,
+          "week": 21,
           "month": 48,
           "year": 363,
           "all": 363
@@ -8587,7 +8587,7 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-nogoodgofers.webp",
       "counts": {
-        "day": 1,
+        "day": 0,
         "week": 16,
         "month": 55,
         "year": 413,
@@ -8602,7 +8602,7 @@
           "all": 50
         },
         "HA9920": {
-          "day": 1,
+          "day": 0,
           "week": 15,
           "month": 50,
           "year": 363,
@@ -8858,8 +8858,8 @@
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-pinballmagic.webp",
       "counts": {
         "day": 1,
-        "week": 18,
-        "month": 69,
+        "week": 17,
+        "month": 68,
         "year": 352,
         "all": 352
       },
@@ -8873,8 +8873,8 @@
         },
         "HA9920": {
           "day": 1,
-          "week": 18,
-          "month": 61,
+          "week": 17,
+          "month": 60,
           "year": 328,
           "all": 328
         }
@@ -9248,7 +9248,7 @@
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-poltergeist.webp",
       "counts": {
         "day": 2,
-        "week": 32,
+        "week": 31,
         "month": 90,
         "year": 100,
         "all": 100
@@ -9263,7 +9263,7 @@
         },
         "HA9920": {
           "day": 1,
-          "week": 30,
+          "week": 29,
           "month": 85,
           "year": 95,
           "all": 95
@@ -9277,11 +9277,11 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-poolsharks.webp",
       "counts": {
-        "day": 0,
-        "week": 3,
-        "month": 14,
-        "year": 216,
-        "all": 216
+        "day": 1,
+        "week": 4,
+        "month": 15,
+        "year": 217,
+        "all": 217
       },
       "modelCounts": {
         "HA9919": {
@@ -9292,11 +9292,11 @@
           "all": 31
         },
         "HA9920": {
-          "day": 0,
-          "week": 3,
-          "month": 13,
-          "year": 185,
-          "all": 185
+          "day": 1,
+          "week": 4,
+          "month": 14,
+          "year": 186,
+          "all": 186
         }
       }
     },
@@ -9397,9 +9397,9 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-pulpfiction.webp",
       "counts": {
-        "day": 6,
+        "day": 3,
         "week": 24,
-        "month": 106,
+        "month": 105,
         "year": 302,
         "all": 302
       },
@@ -9412,9 +9412,9 @@
           "all": 7
         },
         "HA9920": {
-          "day": 6,
+          "day": 3,
           "week": 24,
-          "month": 104,
+          "month": 103,
           "year": 295,
           "all": 295
         }
@@ -9607,11 +9607,11 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-rctycn.webp",
       "counts": {
-        "day": 0,
-        "week": 15,
-        "month": 57,
-        "year": 609,
-        "all": 609
+        "day": 1,
+        "week": 16,
+        "month": 58,
+        "year": 610,
+        "all": 610
       },
       "modelCounts": {
         "HA9919": {
@@ -9622,11 +9622,11 @@
           "all": 42
         },
         "HA9920": {
-          "day": 0,
-          "week": 15,
-          "month": 57,
-          "year": 567,
-          "all": 567
+          "day": 1,
+          "week": 16,
+          "month": 58,
+          "year": 568,
+          "all": 568
         }
       }
     },
@@ -9637,23 +9637,23 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-readyplayerone.webp",
       "counts": {
-        "day": 7,
+        "day": 8,
         "week": 39,
-        "month": 104,
-        "year": 122,
-        "all": 122
+        "month": 105,
+        "year": 123,
+        "all": 123
       },
       "modelCounts": {
         "HA9919": {
-          "day": 0,
-          "week": 3,
-          "month": 6,
-          "year": 6,
-          "all": 6
+          "day": 1,
+          "week": 4,
+          "month": 7,
+          "year": 7,
+          "all": 7
         },
         "HA9920": {
           "day": 7,
-          "week": 36,
+          "week": 35,
           "month": 98,
           "year": 116,
           "all": 116
@@ -9728,7 +9728,7 @@
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-robocop.webp",
       "counts": {
         "day": 7,
-        "week": 92,
+        "week": 88,
         "month": 272,
         "year": 348,
         "all": 348
@@ -9743,7 +9743,7 @@
         },
         "HA9920": {
           "day": 7,
-          "week": 83,
+          "week": 79,
           "month": 253,
           "year": 328,
           "all": 328
@@ -9758,8 +9758,8 @@
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-rockylegends.webp",
       "counts": {
         "day": 5,
-        "week": 26,
-        "month": 110,
+        "week": 25,
+        "month": 109,
         "year": 732,
         "all": 732
       },
@@ -9773,8 +9773,8 @@
         },
         "HA9920": {
           "day": 4,
-          "week": 24,
-          "month": 107,
+          "week": 23,
+          "month": 106,
           "year": 700,
           "all": 700
         }
@@ -9847,26 +9847,26 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-safecracker.webp",
       "counts": {
-        "day": 7,
-        "week": 72,
-        "month": 176,
-        "year": 273,
-        "all": 273
+        "day": 9,
+        "week": 70,
+        "month": 178,
+        "year": 275,
+        "all": 275
       },
       "modelCounts": {
         "HA9919": {
-          "day": 0,
-          "week": 2,
-          "month": 4,
-          "year": 4,
-          "all": 4
+          "day": 1,
+          "week": 3,
+          "month": 5,
+          "year": 5,
+          "all": 5
         },
         "HA9920": {
-          "day": 7,
-          "week": 70,
-          "month": 172,
-          "year": 269,
-          "all": 269
+          "day": 8,
+          "week": 67,
+          "month": 173,
+          "year": 270,
+          "all": 270
         }
       }
     },
@@ -9879,7 +9879,7 @@
       "counts": {
         "day": 0,
         "week": 2,
-        "month": 37,
+        "month": 35,
         "year": 91,
         "all": 91
       },
@@ -9894,7 +9894,7 @@
         "HA9920": {
           "day": 0,
           "week": 2,
-          "month": 31,
+          "month": 29,
           "year": 83,
           "all": 83
         }
@@ -9998,7 +9998,7 @@
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-scream.webp",
       "counts": {
         "day": 5,
-        "week": 48,
+        "week": 47,
         "month": 103,
         "year": 149,
         "all": 149
@@ -10013,7 +10013,7 @@
         },
         "HA9920": {
           "day": 5,
-          "week": 45,
+          "week": 44,
           "month": 95,
           "year": 135,
           "all": 135
@@ -10027,23 +10027,23 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-sdookiss.webp",
       "counts": {
-        "day": 4,
-        "week": 57,
-        "month": 139,
-        "year": 150,
-        "all": 150
+        "day": 6,
+        "week": 58,
+        "month": 141,
+        "year": 152,
+        "all": 152
       },
       "modelCounts": {
         "HA9919": {
-          "day": 0,
-          "week": 6,
-          "month": 9,
-          "year": 9,
-          "all": 9
+          "day": 2,
+          "week": 8,
+          "month": 11,
+          "year": 11,
+          "all": 11
         },
         "HA9920": {
           "day": 4,
-          "week": 51,
+          "week": 50,
           "month": 130,
           "year": 141,
           "all": 141
@@ -10088,7 +10088,7 @@
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-secretservice.webp",
       "counts": {
         "day": 0,
-        "week": 3,
+        "week": 1,
         "month": 17,
         "year": 95,
         "all": 95
@@ -10103,7 +10103,7 @@
         },
         "HA9920": {
           "day": 0,
-          "week": 3,
+          "week": 1,
           "month": 17,
           "year": 89,
           "all": 89
@@ -10238,7 +10238,7 @@
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-simpsons.webp",
       "counts": {
         "day": 11,
-        "week": 69,
+        "week": 67,
         "month": 553,
         "year": 629,
         "all": 629
@@ -10253,7 +10253,7 @@
         },
         "HA9920": {
           "day": 10,
-          "week": 65,
+          "week": 63,
           "month": 508,
           "year": 582,
           "all": 582
@@ -10267,23 +10267,23 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-simpsonspprty.webp",
       "counts": {
-        "day": 16,
-        "week": 53,
+        "day": 13,
+        "week": 52,
         "month": 189,
         "year": 1175,
         "all": 1175
       },
       "modelCounts": {
         "HA9919": {
-          "day": 7,
+          "day": 6,
           "week": 11,
           "month": 20,
           "year": 77,
           "all": 77
         },
         "HA9920": {
-          "day": 9,
-          "week": 42,
+          "day": 7,
+          "week": 41,
           "month": 169,
           "year": 1098,
           "all": 1098
@@ -10418,7 +10418,7 @@
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-southpark.webp",
       "counts": {
         "day": 13,
-        "week": 31,
+        "week": 30,
         "month": 93,
         "year": 681,
         "all": 681
@@ -10433,7 +10433,7 @@
         },
         "HA9920": {
           "day": 11,
-          "week": 27,
+          "week": 26,
           "month": 83,
           "year": 636,
           "all": 636
@@ -10448,7 +10448,7 @@
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-spacecadetge.webp",
       "counts": {
         "day": 12,
-        "week": 48,
+        "week": 47,
         "month": 192,
         "year": 957,
         "all": 957
@@ -10463,7 +10463,7 @@
         },
         "HA9920": {
           "day": 12,
-          "week": 46,
+          "week": 45,
           "month": 180,
           "year": 872,
           "all": 872
@@ -10537,7 +10537,7 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-spaceshuttle.webp",
       "counts": {
-        "day": 5,
+        "day": 1,
         "week": 30,
         "month": 119,
         "year": 644,
@@ -10545,7 +10545,7 @@
       },
       "modelCounts": {
         "HA9919": {
-          "day": 4,
+          "day": 0,
           "week": 6,
           "month": 8,
           "year": 39,
@@ -10659,7 +10659,7 @@
       "counts": {
         "day": 1,
         "week": 19,
-        "month": 88,
+        "month": 87,
         "year": 513,
         "all": 513
       },
@@ -10674,7 +10674,7 @@
         "HA9920": {
           "day": 1,
           "week": 17,
-          "month": 77,
+          "month": 76,
           "year": 469,
           "all": 469
         }
@@ -10687,11 +10687,11 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-spyhunter.webp",
       "counts": {
-        "day": 2,
+        "day": 3,
         "week": 32,
-        "month": 102,
-        "year": 138,
-        "all": 138
+        "month": 103,
+        "year": 139,
+        "all": 139
       },
       "modelCounts": {
         "HA9919": {
@@ -10702,11 +10702,11 @@
           "all": 4
         },
         "HA9920": {
-          "day": 2,
+          "day": 3,
           "week": 29,
-          "month": 99,
-          "year": 134,
-          "all": 134
+          "month": 100,
+          "year": 135,
+          "all": 135
         }
       }
     },
@@ -10717,23 +10717,23 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-starcraft.webp",
       "counts": {
-        "day": 3,
+        "day": 2,
         "week": 33,
-        "month": 125,
-        "year": 146,
-        "all": 146
+        "month": 126,
+        "year": 147,
+        "all": 147
       },
       "modelCounts": {
         "HA9919": {
-          "day": 0,
-          "week": 2,
-          "month": 2,
-          "year": 4,
-          "all": 4
+          "day": 1,
+          "week": 3,
+          "month": 3,
+          "year": 5,
+          "all": 5
         },
         "HA9920": {
-          "day": 3,
-          "week": 31,
+          "day": 1,
+          "week": 30,
           "month": 123,
           "year": 142,
           "all": 142
@@ -10747,23 +10747,23 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-stargazer.webp",
       "counts": {
-        "day": 0,
-        "week": 10,
-        "month": 107,
-        "year": 283,
-        "all": 283
+        "day": 5,
+        "week": 14,
+        "month": 112,
+        "year": 288,
+        "all": 288
       },
       "modelCounts": {
         "HA9919": {
-          "day": 0,
-          "week": 2,
-          "month": 8,
-          "year": 11,
-          "all": 11
+          "day": 5,
+          "week": 7,
+          "month": 13,
+          "year": 16,
+          "all": 16
         },
         "HA9920": {
           "day": 0,
-          "week": 8,
+          "week": 7,
           "month": 99,
           "year": 272,
           "all": 272
@@ -10957,11 +10957,11 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-starwars.webp",
       "counts": {
-        "day": 5,
-        "week": 29,
-        "month": 109,
-        "year": 805,
-        "all": 805
+        "day": 7,
+        "week": 31,
+        "month": 111,
+        "year": 807,
+        "all": 807
       },
       "modelCounts": {
         "HA9919": {
@@ -10972,11 +10972,11 @@
           "all": 46
         },
         "HA9920": {
-          "day": 5,
-          "week": 28,
-          "month": 105,
-          "year": 759,
-          "all": 759
+          "day": 7,
+          "week": 30,
+          "month": 107,
+          "year": 761,
+          "all": 761
         }
       }
     },
@@ -11017,11 +11017,11 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-starwarstrilogy.webp",
       "counts": {
-        "day": 9,
-        "week": 43,
-        "month": 214,
-        "year": 1213,
-        "all": 1213
+        "day": 10,
+        "week": 44,
+        "month": 205,
+        "year": 1214,
+        "all": 1214
       },
       "modelCounts": {
         "HA9919": {
@@ -11032,11 +11032,11 @@
           "all": 58
         },
         "HA9920": {
-          "day": 9,
-          "week": 37,
-          "month": 200,
-          "year": 1155,
-          "all": 1155
+          "day": 10,
+          "week": 38,
+          "month": 191,
+          "year": 1156,
+          "all": 1156
         }
       }
     },
@@ -11077,8 +11077,8 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-strangerthings.webp",
       "counts": {
-        "day": 4,
-        "week": 29,
+        "day": 3,
+        "week": 28,
         "month": 118,
         "year": 1324,
         "all": 1324
@@ -11092,8 +11092,8 @@
           "all": 106
         },
         "HA9920": {
-          "day": 4,
-          "week": 27,
+          "day": 3,
+          "week": 26,
           "month": 104,
           "year": 1218,
           "all": 1218
@@ -11108,7 +11108,7 @@
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-strangerthings4.webp",
       "counts": {
         "day": 7,
-        "week": 50,
+        "week": 48,
         "month": 111,
         "year": 130,
         "all": 130
@@ -11123,7 +11123,7 @@
         },
         "HA9920": {
           "day": 7,
-          "week": 46,
+          "week": 44,
           "month": 103,
           "year": 120,
           "all": 120
@@ -11167,11 +11167,11 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-strikes.webp",
       "counts": {
-        "day": 13,
-        "week": 75,
-        "month": 159,
-        "year": 186,
-        "all": 186
+        "day": 17,
+        "week": 80,
+        "month": 164,
+        "year": 191,
+        "all": 191
       },
       "modelCounts": {
         "HA9919": {
@@ -11182,11 +11182,11 @@
           "all": 3
         },
         "HA9920": {
-          "day": 13,
-          "week": 73,
-          "month": 156,
-          "year": 183,
-          "all": 183
+          "day": 17,
+          "week": 78,
+          "month": 161,
+          "year": 188,
+          "all": 188
         }
       }
     },
@@ -11227,11 +11227,11 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-supermanjl.webp",
       "counts": {
-        "day": 6,
-        "week": 32,
-        "month": 247,
-        "year": 278,
-        "all": 278
+        "day": 7,
+        "week": 33,
+        "month": 248,
+        "year": 279,
+        "all": 279
       },
       "modelCounts": {
         "HA9919": {
@@ -11242,11 +11242,11 @@
           "all": 28
         },
         "HA9920": {
-          "day": 6,
-          "week": 29,
-          "month": 231,
-          "year": 250,
-          "all": 250
+          "day": 7,
+          "week": 30,
+          "month": 232,
+          "year": 251,
+          "all": 251
         }
       }
     },
@@ -11257,9 +11257,9 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-supermario.webp",
       "counts": {
-        "day": 25,
-        "week": 49,
-        "month": 130,
+        "day": 24,
+        "week": 46,
+        "month": 129,
         "year": 1110,
         "all": 1110
       },
@@ -11272,9 +11272,9 @@
           "all": 66
         },
         "HA9920": {
-          "day": 18,
-          "week": 38,
-          "month": 115,
+          "day": 17,
+          "week": 35,
+          "month": 114,
           "year": 1044,
           "all": 1044
         }
@@ -11287,11 +11287,11 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-surfnsafari.webp",
       "counts": {
-        "day": 5,
-        "week": 10,
-        "month": 36,
-        "year": 271,
-        "all": 271
+        "day": 6,
+        "week": 11,
+        "month": 37,
+        "year": 272,
+        "all": 272
       },
       "modelCounts": {
         "HA9919": {
@@ -11302,11 +11302,11 @@
           "all": 38
         },
         "HA9920": {
-          "day": 2,
-          "week": 4,
-          "month": 27,
-          "year": 233,
-          "all": 233
+          "day": 3,
+          "week": 5,
+          "month": 28,
+          "year": 234,
+          "all": 234
         }
       }
     },
@@ -11347,11 +11347,11 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-swordsoffury.webp",
       "counts": {
-        "day": 1,
-        "week": 5,
-        "month": 33,
-        "year": 311,
-        "all": 311
+        "day": 2,
+        "week": 6,
+        "month": 34,
+        "year": 312,
+        "all": 312
       },
       "modelCounts": {
         "HA9919": {
@@ -11362,11 +11362,11 @@
           "all": 17
         },
         "HA9920": {
-          "day": 1,
-          "week": 5,
-          "month": 33,
-          "year": 294,
-          "all": 294
+          "day": 2,
+          "week": 6,
+          "month": 34,
+          "year": 295,
+          "all": 295
         }
       }
     },
@@ -11377,11 +11377,11 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-t2.webp",
       "counts": {
-        "day": 15,
-        "week": 69,
-        "month": 266,
-        "year": 2273,
-        "all": 2273
+        "day": 23,
+        "week": 78,
+        "month": 275,
+        "year": 2282,
+        "all": 2282
       },
       "modelCounts": {
         "HA9919": {
@@ -11392,11 +11392,11 @@
           "all": 91
         },
         "HA9920": {
-          "day": 15,
-          "week": 68,
-          "month": 262,
-          "year": 2182,
-          "all": 2182
+          "day": 23,
+          "week": 77,
+          "month": 271,
+          "year": 2191,
+          "all": 2191
         }
       }
     },
@@ -11559,7 +11559,7 @@
       "counts": {
         "day": 17,
         "week": 31,
-        "month": 211,
+        "month": 209,
         "year": 484,
         "all": 484
       },
@@ -11574,7 +11574,7 @@
         "HA9920": {
           "day": 17,
           "week": 31,
-          "month": 204,
+          "month": 202,
           "year": 464,
           "all": 464
         }
@@ -11587,8 +11587,8 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-tftc.webp",
       "counts": {
-        "day": 20,
-        "week": 48,
+        "day": 15,
+        "week": 47,
         "month": 155,
         "year": 1616,
         "all": 1616
@@ -11602,8 +11602,8 @@
           "all": 138
         },
         "HA9920": {
-          "day": 19,
-          "week": 41,
+          "day": 14,
+          "week": 40,
           "month": 134,
           "year": 1478,
           "all": 1478
@@ -11617,26 +11617,26 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-theatreofmagic.webp",
       "counts": {
-        "day": 5,
-        "week": 61,
-        "month": 435,
-        "year": 999,
-        "all": 999
+        "day": 8,
+        "week": 63,
+        "month": 438,
+        "year": 1002,
+        "all": 1002
       },
       "modelCounts": {
         "HA9919": {
           "day": 0,
-          "week": 9,
+          "week": 8,
           "month": 55,
           "year": 117,
           "all": 117
         },
         "HA9920": {
-          "day": 5,
-          "week": 52,
-          "month": 380,
-          "year": 882,
-          "all": 882
+          "day": 8,
+          "week": 55,
+          "month": 383,
+          "year": 885,
+          "all": 885
         }
       }
     },
@@ -11709,7 +11709,7 @@
       "counts": {
         "day": 1,
         "week": 8,
-        "month": 28,
+        "month": 27,
         "year": 220,
         "all": 220
       },
@@ -11724,7 +11724,7 @@
         "HA9920": {
           "day": 1,
           "week": 7,
-          "month": 26,
+          "month": 25,
           "year": 205,
           "all": 205
         }
@@ -11737,11 +11737,11 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-thundercats.webp",
       "counts": {
-        "day": 10,
-        "week": 65,
-        "month": 142,
-        "year": 234,
-        "all": 234
+        "day": 11,
+        "week": 64,
+        "month": 143,
+        "year": 235,
+        "all": 235
       },
       "modelCounts": {
         "HA9919": {
@@ -11752,11 +11752,11 @@
           "all": 22
         },
         "HA9920": {
-          "day": 10,
-          "week": 60,
-          "month": 134,
-          "year": 212,
-          "all": 212
+          "day": 11,
+          "week": 59,
+          "month": 135,
+          "year": 213,
+          "all": 213
         }
       }
     },
@@ -11828,7 +11828,7 @@
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-tmnt.webp",
       "counts": {
         "day": 0,
-        "week": 14,
+        "week": 12,
         "month": 98,
         "year": 777,
         "all": 777
@@ -11836,14 +11836,14 @@
       "modelCounts": {
         "HA9919": {
           "day": 0,
-          "week": 1,
+          "week": 0,
           "month": 1,
           "year": 76,
           "all": 76
         },
         "HA9920": {
           "day": 0,
-          "week": 13,
+          "week": 12,
           "month": 97,
           "year": 701,
           "all": 701
@@ -11858,7 +11858,7 @@
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-tmntremix.webp",
       "counts": {
         "day": 7,
-        "week": 30,
+        "week": 25,
         "month": 105,
         "year": 836,
         "all": 836
@@ -11866,14 +11866,14 @@
       "modelCounts": {
         "HA9919": {
           "day": 2,
-          "week": 11,
+          "week": 9,
           "month": 16,
           "year": 122,
           "all": 122
         },
         "HA9920": {
           "day": 5,
-          "week": 19,
+          "week": 16,
           "month": 89,
           "year": 714,
           "all": 714
@@ -11888,10 +11888,10 @@
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-tna.webp",
       "counts": {
         "day": 7,
-        "week": 33,
-        "month": 162,
-        "year": 1179,
-        "all": 1179
+        "week": 34,
+        "month": 163,
+        "year": 1180,
+        "all": 1180
       },
       "modelCounts": {
         "HA9919": {
@@ -11903,10 +11903,10 @@
         },
         "HA9920": {
           "day": 6,
-          "week": 30,
-          "month": 146,
-          "year": 1101,
-          "all": 1101
+          "week": 31,
+          "month": 147,
+          "year": 1102,
+          "all": 1102
         }
       }
     },
@@ -11917,11 +11917,11 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-tnes.webp",
       "counts": {
-        "day": 0,
-        "week": 1,
-        "month": 18,
-        "year": 177,
-        "all": 177
+        "day": 1,
+        "week": 2,
+        "month": 19,
+        "year": 178,
+        "all": 178
       },
       "modelCounts": {
         "HA9919": {
@@ -11932,11 +11932,11 @@
           "all": 8
         },
         "HA9920": {
-          "day": 0,
-          "week": 0,
-          "month": 15,
-          "year": 169,
-          "all": 169
+          "day": 1,
+          "week": 1,
+          "month": 16,
+          "year": 170,
+          "all": 170
         }
       }
     },
@@ -11947,7 +11947,7 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-tommy.webp",
       "counts": {
-        "day": 6,
+        "day": 5,
         "week": 28,
         "month": 84,
         "year": 580,
@@ -11962,7 +11962,7 @@
           "all": 20
         },
         "HA9920": {
-          "day": 6,
+          "day": 5,
           "week": 25,
           "month": 78,
           "year": 560,
@@ -12007,7 +12007,7 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-torpedoalley.webp",
       "counts": {
-        "day": 3,
+        "day": 2,
         "week": 10,
         "month": 29,
         "year": 131,
@@ -12022,7 +12022,7 @@
           "all": 3
         },
         "HA9920": {
-          "day": 3,
+          "day": 2,
           "week": 10,
           "month": 29,
           "year": 128,
@@ -12037,7 +12037,7 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-totan.webp",
       "counts": {
-        "day": 7,
+        "day": 4,
         "week": 33,
         "month": 140,
         "year": 714,
@@ -12045,7 +12045,7 @@
       },
       "modelCounts": {
         "HA9919": {
-          "day": 6,
+          "day": 3,
           "week": 10,
           "month": 21,
           "year": 97,
@@ -12098,7 +12098,7 @@
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-transformersmod.webp",
       "counts": {
         "day": 24,
-        "week": 40,
+        "week": 39,
         "month": 131,
         "year": 766,
         "all": 766
@@ -12113,7 +12113,7 @@
         },
         "HA9920": {
           "day": 24,
-          "week": 39,
+          "week": 38,
           "month": 128,
           "year": 723,
           "all": 723
@@ -12339,7 +12339,7 @@
       "counts": {
         "day": 7,
         "week": 18,
-        "month": 81,
+        "month": 78,
         "year": 757,
         "all": 757
       },
@@ -12354,7 +12354,7 @@
         "HA9920": {
           "day": 5,
           "week": 15,
-          "month": 72,
+          "month": 69,
           "year": 696,
           "all": 696
         }
@@ -12397,7 +12397,7 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-underwater.webp",
       "counts": {
-        "day": 2,
+        "day": 0,
         "week": 13,
         "month": 25,
         "year": 198,
@@ -12412,7 +12412,7 @@
           "all": 10
         },
         "HA9920": {
-          "day": 2,
+          "day": 0,
           "week": 11,
           "month": 23,
           "year": 188,
@@ -12427,7 +12427,7 @@
       "nsfw": true,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-vampirella.webp",
       "counts": {
-        "day": 2,
+        "day": 1,
         "week": 9,
         "month": 26,
         "year": 435,
@@ -12442,7 +12442,7 @@
           "all": 25
         },
         "HA9920": {
-          "day": 2,
+          "day": 1,
           "week": 9,
           "month": 25,
           "year": 410,
@@ -12457,7 +12457,7 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-victory.webp",
       "counts": {
-        "day": 2,
+        "day": 1,
         "week": 5,
         "month": 10,
         "year": 154,
@@ -12472,7 +12472,7 @@
           "all": 20
         },
         "HA9920": {
-          "day": 2,
+          "day": 1,
           "week": 5,
           "month": 10,
           "year": 134,
@@ -12487,7 +12487,7 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-vipernight.webp",
       "counts": {
-        "day": 1,
+        "day": 0,
         "week": 7,
         "month": 219,
         "year": 788,
@@ -12502,7 +12502,7 @@
           "all": 18
         },
         "HA9920": {
-          "day": 1,
+          "day": 0,
           "week": 7,
           "month": 212,
           "year": 770,
@@ -12547,7 +12547,7 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-vortex.webp",
       "counts": {
-        "day": 1,
+        "day": 0,
         "week": 2,
         "month": 18,
         "year": 139,
@@ -12562,7 +12562,7 @@
           "all": 3
         },
         "HA9920": {
-          "day": 1,
+          "day": 0,
           "week": 2,
           "month": 18,
           "year": 136,
@@ -12607,7 +12607,7 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-walkure.webp",
       "counts": {
-        "day": 1,
+        "day": 0,
         "week": 3,
         "month": 4,
         "year": 45,
@@ -12622,7 +12622,7 @@
           "all": 1
         },
         "HA9920": {
-          "day": 1,
+          "day": 0,
           "week": 3,
           "month": 4,
           "year": 44,
@@ -12637,7 +12637,7 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-walkyria.webp",
       "counts": {
-        "day": 1,
+        "day": 0,
         "week": 6,
         "month": 13,
         "year": 95,
@@ -12652,7 +12652,7 @@
           "all": 2
         },
         "HA9920": {
-          "day": 1,
+          "day": 0,
           "week": 6,
           "month": 13,
           "year": 93,
@@ -12697,7 +12697,7 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-whitewater.webp",
       "counts": {
-        "day": 4,
+        "day": 3,
         "week": 27,
         "month": 117,
         "year": 746,
@@ -12712,7 +12712,7 @@
           "all": 81
         },
         "HA9920": {
-          "day": 4,
+          "day": 3,
           "week": 25,
           "month": 107,
           "year": 665,
@@ -12727,11 +12727,11 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-whoanellie.webp",
       "counts": {
-        "day": 2,
-        "week": 11,
-        "month": 33,
-        "year": 234,
-        "all": 234
+        "day": 3,
+        "week": 12,
+        "month": 34,
+        "year": 235,
+        "all": 235
       },
       "modelCounts": {
         "HA9919": {
@@ -12742,11 +12742,11 @@
           "all": 4
         },
         "HA9920": {
-          "day": 2,
-          "week": 11,
-          "month": 32,
-          "year": 230,
-          "all": 230
+          "day": 3,
+          "week": 12,
+          "month": 33,
+          "year": 231,
+          "all": 231
         }
       }
     },
@@ -12757,7 +12757,7 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-whodunnit.webp",
       "counts": {
-        "day": 3,
+        "day": 2,
         "week": 14,
         "month": 33,
         "year": 351,
@@ -12772,7 +12772,7 @@
           "all": 27
         },
         "HA9920": {
-          "day": 3,
+          "day": 2,
           "week": 11,
           "month": 30,
           "year": 324,
@@ -12788,10 +12788,10 @@
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-whodunnit1947.webp",
       "counts": {
         "day": 5,
-        "week": 19,
-        "month": 54,
-        "year": 362,
-        "all": 362
+        "week": 20,
+        "month": 55,
+        "year": 363,
+        "all": 363
       },
       "modelCounts": {
         "HA9919": {
@@ -12803,10 +12803,10 @@
         },
         "HA9920": {
           "day": 5,
-          "week": 19,
-          "month": 53,
-          "year": 345,
-          "all": 345
+          "week": 20,
+          "month": 54,
+          "year": 346,
+          "all": 346
         }
       }
     },
@@ -12878,7 +12878,7 @@
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-worldcupsoccer.webp",
       "counts": {
         "day": 5,
-        "week": 48,
+        "week": 47,
         "month": 212,
         "year": 907,
         "all": 907
@@ -12893,7 +12893,7 @@
         },
         "HA9920": {
           "day": 5,
-          "week": 47,
+          "week": 46,
           "month": 211,
           "year": 814,
           "all": 814
@@ -12909,7 +12909,7 @@
       "counts": {
         "day": 1,
         "week": 19,
-        "month": 224,
+        "month": 218,
         "year": 524,
         "all": 524
       },
@@ -12924,7 +12924,7 @@
         "HA9920": {
           "day": 1,
           "week": 14,
-          "month": 200,
+          "month": 194,
           "year": 484,
           "all": 484
         }
@@ -12968,8 +12968,8 @@
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-wutheringwaves.webp",
       "counts": {
         "day": 0,
-        "week": 8,
-        "month": 34,
+        "week": 6,
+        "month": 33,
         "year": 279,
         "all": 279
       },
@@ -12983,8 +12983,8 @@
         },
         "HA9920": {
           "day": 0,
-          "week": 8,
-          "month": 28,
+          "week": 6,
+          "month": 27,
           "year": 240,
           "all": 240
         }
@@ -12997,9 +12997,9 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-wwind.webp",
       "counts": {
-        "day": 4,
+        "day": 3,
         "week": 10,
-        "month": 80,
+        "month": 63,
         "year": 282,
         "all": 282
       },
@@ -13012,9 +13012,9 @@
           "all": 32
         },
         "HA9920": {
-          "day": 4,
+          "day": 3,
           "week": 10,
-          "month": 79,
+          "month": 62,
           "year": 250,
           "all": 250
         }
@@ -13087,8 +13087,8 @@
       "nsfw": false,
       "launcherImage": "https://raw.githubusercontent.com/LegendsUnchained/vpx-standalone-alp4k/manifest/boxart/vpx-xmen.webp",
       "counts": {
-        "day": 6,
-        "week": 43,
+        "day": 3,
+        "week": 42,
         "month": 171,
         "year": 1468,
         "all": 1468
@@ -13102,8 +13102,8 @@
           "all": 116
         },
         "HA9920": {
-          "day": 6,
-          "week": 38,
+          "day": 3,
+          "week": 37,
           "month": 161,
           "year": 1352,
           "all": 1352
@@ -13149,7 +13149,7 @@
       "counts": {
         "day": 2,
         "week": 6,
-        "month": 102,
+        "month": 101,
         "year": 374,
         "all": 374
       },
@@ -13164,7 +13164,7 @@
         "HA9920": {
           "day": 2,
           "week": 3,
-          "month": 35,
+          "month": 34,
           "year": 291,
           "all": 291
         }
